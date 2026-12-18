@@ -256,3 +256,4 @@ tr.today { background: #FFF3DC; font-weight: 600; }
   .section { padding: 72px 0; }
   .service-list { grid-template-columns: repeat(4, 1fr); }
 }
+td.price { white-space: nowrap; font-weight: 600; color: var(—pine); }
